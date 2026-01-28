@@ -1,0 +1,44 @@
+{
+  "posts": [
+    {
+      "id": "1243",
+      "category": "technology",
+      "title": "first",
+      "text": "Hello Boris",
+      "done": false,
+      "userId": "3455",
+      "createAt": "2022-01-12T06:15:00.000Z",
+      "updateAt": "2022-01-12T06:15:00.000Z"
+    },
+    {
+      "id": "5129",
+      "category": "technology",
+      "title": "dffdffg",
+      "text": "gffgfgfg",
+      "done": false,
+      "userId": "3455",
+      "createAt": "2026-01-23T03:55:14.418Z",
+      "updateAt": "2026-01-23T03:55:14.419Z"
+    },
+    {
+      "id": "eabf",
+      "category": "technology",
+      "title": "gfbvbbvb",
+      "text": "vbvvbb",
+      "done": false,
+      "userId": "3455",
+      "createAt": "2026-01-23T06:03:48.669Z",
+      "updateAt": "2026-01-23T06:03:48.670Z"
+    },
+    {
+      "id": "78c6",
+      "category": "design",
+      "title": "Design",
+      "text": "Hello New Post",
+      "done": false,
+      "userId": "3455",
+      "createAt": "2026-01-26T07:07:17.726Z",
+      "updateAt": "2026-01-26T07:07:17.726Z"
+    }
+  ]
+}
